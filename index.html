@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido Pizza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>🍕 Pedido Pizza</h1>
+        <p class="subtitle">Monte sua pizza e acompanhe o valor em tempo real.</p>
+
+        <form id="pizza-form">
+            <div class="field">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+            </div>
+
+            <div class="field">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="nome@exemplo.com" required>
+            </div>
+
+            <div class="field">
+                <label>Tamanho</label>
+                <div class="options">
+                    <label class="option-item">
+                        <input type="radio" name="tamanho" value="g" data-price="55" checked>
+                        Grande (R$ 55)
+                    </label>
+                    <label class="option-item">
+                        <input type="radio" name="tamanho" value="m" data-price="42">
+                        Médio (R$ 42)
+                    </label>
+                    <label class="option-item">
+                        <input type="radio" name="tamanho" value="p" data-price="30">
+                        Pequeno (R$ 30)
+                    </label>
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="sabor">Sabor</label>
+                <select id="sabor" name="sabor">
+                    <option value="Calabresa">Calabresa</option>
+                    <option value="Napolitana">Napolitana</option>
+                    <option value="Marguerita">Marguerita</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Adicionais</label>
+                <div class="options">
+                    <label class="option-item">
+                        <input type="checkbox" name="borda" value="Borda recheada" data-price="8">
+                        Borda recheada (+R$ 8)
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" name="queijo" value="Queijo extra" data-price="6">
+                        Queijo extra (+R$ 6)
+                    </label>
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="mensagem">Comentário</label>
+                <textarea id="mensagem" name="mensagem" rows="3" placeholder="Ex: tirar cebola, entregar na portaria..."></textarea>
+            </div>
+
+            <div class="total-box">
+                <span>Total estimado:</span>
+                <strong id="total-price">R$ 55,00</strong>
+            </div>
+
+            <button type="submit" class="btn-submit">Finalizar Pedido</button>
+        </form>
+
+        <section id="order-summary" class="summary hidden" aria-live="polite">
+            <h2>✅ Pedido Confirmado!</h2>
+            <div id="summary-content"></div>
+            <button type="button" id="new-order-btn" class="btn-secondary">Fazer outro pedido</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
