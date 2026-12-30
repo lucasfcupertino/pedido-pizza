@@ -1,4 +1,4 @@
-# 🍕 Pedido Pizza
+# 🍕 Pedido de Pizza
 
 Formulário interativo de pedidos de pizza desenvolvido com **HTML5**, **CSS3** e **JavaScript** puro.
 
